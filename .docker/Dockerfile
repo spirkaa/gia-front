@@ -1,4 +1,4 @@
-FROM peytonyip/nginx-brotli:1.31.8
+FROM peytonyip/nginx-brotli:1.31.10
 
 ENV TZ=Europe/Moscow
 
